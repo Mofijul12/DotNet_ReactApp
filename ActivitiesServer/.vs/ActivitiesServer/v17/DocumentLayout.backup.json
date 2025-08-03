@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HomePC\\Desktop\\DotNet_React\\ActivitiesServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09CC40DA-BCA5-4290-B943-B1B26F65F30E}|ActivitiesServer\\ActivitiesServer.csproj|c:\\users\\homepc\\desktop\\dotnet_react\\activitiesserver\\activitiesserver\\controllers\\dailyactivitiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09CC40DA-BCA5-4290-B943-B1B26F65F30E}|ActivitiesServer\\ActivitiesServer.csproj|solutionrelative:activitiesserver\\controllers\\dailyactivitiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09CC40DA-BCA5-4290-B943-B1B26F65F30E}|ActivitiesServer\\ActivitiesServer.csproj|c:\\users\\homepc\\desktop\\dotnet_react\\activitiesserver\\activitiesserver\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{09CC40DA-BCA5-4290-B943-B1B26F65F30E}|ActivitiesServer\\ActivitiesServer.csproj|solutionrelative:activitiesserver\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09CC40DA-BCA5-4290-B943-B1B26F65F30E}|ActivitiesServer\\ActivitiesServer.csproj|c:\\users\\homepc\\desktop\\dotnet_react\\activitiesserver\\activitiesserver\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09CC40DA-BCA5-4290-B943-B1B26F65F30E}|ActivitiesServer\\ActivitiesServer.csproj|solutionrelative:activitiesserver\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09CC40DA-BCA5-4290-B943-B1B26F65F30E}|ActivitiesServer\\ActivitiesServer.csproj|c:\\users\\homepc\\desktop\\dotnet_react\\activitiesserver\\activitiesserver\\activitiesserver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{09CC40DA-BCA5-4290-B943-B1B26F65F30E}|ActivitiesServer\\ActivitiesServer.csproj|solutionrelative:activitiesserver\\activitiesserver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09CC40DA-BCA5-4290-B943-B1B26F65F30E}|ActivitiesServer\\ActivitiesServer.csproj|c:\\users\\homepc\\desktop\\dotnet_react\\activitiesserver\\activitiesserver\\model\\dbmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09CC40DA-BCA5-4290-B943-B1B26F65F30E}|ActivitiesServer\\ActivitiesServer.csproj|solutionrelative:activitiesserver\\model\\dbmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09CC40DA-BCA5-4290-B943-B1B26F65F30E}|ActivitiesServer\\ActivitiesServer.csproj|c:\\users\\homepc\\desktop\\dotnet_react\\activitiesserver\\activitiesserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09CC40DA-BCA5-4290-B943-B1B26F65F30E}|ActivitiesServer\\ActivitiesServer.csproj|solutionrelative:activitiesserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09CC40DA-BCA5-4290-B943-B1B26F65F30E}|ActivitiesServer\\ActivitiesServer.csproj|c:\\users\\homepc\\desktop\\dotnet_react\\activitiesserver\\activitiesserver\\migrations\\20250802220807_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09CC40DA-BCA5-4290-B943-B1B26F65F30E}|ActivitiesServer\\ActivitiesServer.csproj|solutionrelative:activitiesserver\\migrations\\20250802220807_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20250802220807_First.cs",
+              "DocumentMoniker": "C:\\Users\\HomePC\\Desktop\\DotNet_React\\ActivitiesServer\\ActivitiesServer\\Migrations\\20250802220807_First.cs",
+              "RelativeDocumentMoniker": "ActivitiesServer\\Migrations\\20250802220807_First.cs",
+              "ToolTip": "C:\\Users\\HomePC\\Desktop\\DotNet_React\\ActivitiesServer\\ActivitiesServer\\Migrations\\20250802220807_First.cs",
+              "RelativeToolTip": "ActivitiesServer\\Migrations\\20250802220807_First.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T22:08:07.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HomePC\\Desktop\\DotNet_React\\ActivitiesServer\\ActivitiesServer\\Program.cs",
+              "RelativeDocumentMoniker": "ActivitiesServer\\Program.cs",
+              "ToolTip": "C:\\Users\\HomePC\\Desktop\\DotNet_React\\ActivitiesServer\\ActivitiesServer\\Program.cs",
+              "RelativeToolTip": "ActivitiesServer\\Program.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAwwH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T22:04:04.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HomePC\\Desktop\\DotNet_React\\ActivitiesServer\\ActivitiesServer\\appsettings.json",
+              "RelativeDocumentMoniker": "ActivitiesServer\\appsettings.json",
+              "ToolTip": "C:\\Users\\HomePC\\Desktop\\DotNet_React\\ActivitiesServer\\ActivitiesServer\\appsettings.json",
+              "RelativeToolTip": "ActivitiesServer\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-02T22:01:11.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DailyActivitiesController.cs",
+              "DocumentMoniker": "C:\\Users\\HomePC\\Desktop\\DotNet_React\\ActivitiesServer\\ActivitiesServer\\Controllers\\DailyActivitiesController.cs",
+              "RelativeDocumentMoniker": "ActivitiesServer\\Controllers\\DailyActivitiesController.cs",
+              "ToolTip": "C:\\Users\\HomePC\\Desktop\\DotNet_React\\ActivitiesServer\\ActivitiesServer\\Controllers\\DailyActivitiesController.cs",
+              "RelativeToolTip": "ActivitiesServer\\Controllers\\DailyActivitiesController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAA5wBoAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T21:59:05.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\HomePC\\Desktop\\DotNet_React\\ActivitiesServer\\ActivitiesServer\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ActivitiesServer\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\HomePC\\Desktop\\DotNet_React\\ActivitiesServer\\ActivitiesServer\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ActivitiesServer\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwDoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T21:57:02.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ActivitiesServer.csproj",
+              "DocumentMoniker": "C:\\Users\\HomePC\\Desktop\\DotNet_React\\ActivitiesServer\\ActivitiesServer\\ActivitiesServer.csproj",
+              "RelativeDocumentMoniker": "ActivitiesServer\\ActivitiesServer.csproj",
+              "ToolTip": "C:\\Users\\HomePC\\Desktop\\DotNet_React\\ActivitiesServer\\ActivitiesServer\\ActivitiesServer.csproj",
+              "RelativeToolTip": "ActivitiesServer\\ActivitiesServer.csproj",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-02T21:54:21.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DbModel.cs",
+              "DocumentMoniker": "C:\\Users\\HomePC\\Desktop\\DotNet_React\\ActivitiesServer\\ActivitiesServer\\Model\\DbModel.cs",
+              "RelativeDocumentMoniker": "ActivitiesServer\\Model\\DbModel.cs",
+              "ToolTip": "C:\\Users\\HomePC\\Desktop\\DotNet_React\\ActivitiesServer\\ActivitiesServer\\Model\\DbModel.cs",
+              "RelativeToolTip": "ActivitiesServer\\Model\\DbModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T21:51:00.714Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
